@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Temperature Converter</h2>
+
+        <div class="toggle-buttons">
+            <button id="celsiusBtn" onclick="showCelsius()">
+                °C to °F
+            </button>
+
+            <button id="fahrenheitBtn" onclick="showFahrenheit()">
+                °F to °C
+            </button>
+        </div>
+
+        <label id="inputLabel">Enter Celsius (°C)</label>
+
+        <input type="number" id="temperature" placeholder="Enter temperature">
+
+        <button class="convert-btn" onclick="convertTemperature()">
+            Convert
+        </button>
+
+        <h3 id="result">Your result will appear here</h3>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
